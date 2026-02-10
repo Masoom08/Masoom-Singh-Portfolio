@@ -47,58 +47,55 @@ export default function Hero() {
             </div>
 
             {/* CTA buttons */}
-<div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-  
-  {/* Resume */}
-  <a
-    href="https://drive.google.com/file/d/1zhAyHLb6einOn9F8WtTJqF4tJJ7HWg5C/view?usp=sharing"
-    className="
-      px-6 py-3 rounded-xl
-      bg-purple-600 text-white
-      hover:bg-purple-700
-      transition
-      font-medium
-    "
-  >
-    Download Resume
-  </a>
+            <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+              
+              {/* Resume */}
+              <a
+                href="https://drive.google.com/file/d/1zhAyHLb6einOn9F8WtTJqF4tJJ7HWg5C/view?usp=sharing"
+                className="
+                  px-6 py-3 rounded-xl
+                  bg-purple-600 text-white
+                  hover:bg-purple-700
+                  transition
+                  font-medium
+                "
+              >
+                Download Resume
+              </a>
 
-  {/* GitHub */}
-  <a
-    href="https://github.com/masoom08"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="
-      px-6 py-3 rounded-xl
-      bg-white text-black
-      hover:bg-gray-200
-      transition
-      font-medium
-    "
-  >
-    GitHub
-  </a>
+              {/* GitHub */}
+              <a
+                href="https://github.com/masoom08"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="
+                  px-6 py-3 rounded-xl
+                  bg-white text-black
+                  hover:bg-gray-200
+                  transition
+                  font-medium
+                "
+              >
+                GitHub
+              </a>
 
-  {/* LinkedIn */}
-  <a
-    href="https://www.linkedin.com/in/masoom-singh-316b9b263/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="
-      px-6 py-3 rounded-xl
-      bg-white text-black
-      hover:bg-gray-200
-      transition
-      font-medium
-    "
-  >
-    LinkedIn
-  </a>
-</div>
-
-
+              {/* LinkedIn */}
+              <a
+                href="https://www.linkedin.com/in/masoom-singh-316b9b263/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="
+                  px-6 py-3 rounded-xl
+                  bg-white text-black
+                  hover:bg-gray-200
+                  transition
+                  font-medium
+                "
+              >
+                LinkedIn
+              </a>
+            </div>
           </motion.div>
-
         </div>
       </div>
     </section>

@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { skillsData } from "./skillsData";
+import { skillsData } from "../data/skillsData";
 
 export default function Skills() {
   return (

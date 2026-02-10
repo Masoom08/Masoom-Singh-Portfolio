@@ -1,7 +1,7 @@
-export const skillsData = [
-  // =========================
+import { SkillCategory } from "../types/skillsType";
+
+export const skillsData: SkillCategory[] = [
   // Programming Languages
-  // =========================
   {
     title: "Programming Languages",
     items: [
@@ -27,9 +27,7 @@ export const skillsData = [
     ],
   },
 
-  // =========================
   // Web Technologies
-  // =========================
   {
     title: "Web Technologies",
     items: [
@@ -55,9 +53,7 @@ export const skillsData = [
     ],
   },
 
-  // =========================
   // Frameworks & Runtime
-  // =========================
   {
     title: "Frameworks & Runtime",
     items: [
@@ -97,18 +93,11 @@ export const skillsData = [
         description: "High-performance Python APIs.",
         tags: ["REST", "Async"],
       },
-      // {
-      //   name: "Django",
-      //   icon: "/icons/django.svg",
-      //   description: "Full-stack Python web framework.",
-      //   tags: ["MVC", "ORM"],
-      // },
+      
     ],
   },
 
-  // =========================
-  // Android Development (Dedicated Respect)
-  // =========================
+  // Android Development 
   {
     title: "Android Development",
     items: [
@@ -151,9 +140,7 @@ export const skillsData = [
     ],
   },
 
-  // =========================
   // Cross-Platform App Development
-  // =========================
   {
     title: "Cross-Platform App Development",
     items: [
@@ -178,9 +165,7 @@ export const skillsData = [
     ],
   },
 
-  // =========================
   // Databases
-  // =========================
   {
     title: "Databases",
     items: [
@@ -211,9 +196,7 @@ export const skillsData = [
     ],
   },
 
-  // =========================
   // Cloud Platforms
-  // =========================
   {
     title: "Cloud Platforms",
     items: [
@@ -232,9 +215,7 @@ export const skillsData = [
     ],
   },
 
-  // =========================
   // APIs & Architecture
-  // =========================
   {
     title: "APIs & Architecture",
     items: [
@@ -252,10 +233,7 @@ export const skillsData = [
       },
     ],
   },
-
-  // =========================
   // Tools & Platforms
-  // =========================
   {
     title: "Tools & Platforms",
     items: [
@@ -268,9 +246,7 @@ export const skillsData = [
     ],
   },
 
-  // =========================
   // AI / ML
-  // =========================
   // {
   //   title: "AI / ML",
   //   items: [
@@ -295,9 +271,7 @@ export const skillsData = [
   //   ],
   // },
 
-  // =========================
   // UI / UX
-  // =========================
   {
     title: "UI / UX",
     items: [
